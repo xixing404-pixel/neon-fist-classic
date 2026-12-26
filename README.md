@@ -10,7 +10,9 @@ Choose your fighter, learn a three-hit combo, then battle through a neon-lit cit
 **v1.0.0 · No installation · No account · Offline play**
 
 ## Play
-Online demo: planned for GitHub Pages; not yet deployed. For now, open [index.html](index.html) locally in desktop Chrome or Edge. To serve locally, use any static HTTP server; the relative paths support a repository subdirectory. Add `?lang=en` or `?lang=zh` to choose a language. Preferences and survival records stay in local storage when available.
+**[Play in English](https://xixing404-pixel.github.io/neon-fist-classic/?lang=en) · [中文试玩](https://xixing404-pixel.github.io/neon-fist-classic/?lang=zh)**
+
+To play offline, open [index.html](index.html) in desktop Chrome or Edge. To serve locally, use any static HTTP server; the relative paths support a repository subdirectory. Add `?lang=en` or `?lang=zh` to choose a language. Preferences and survival records stay in local storage when available.
 
 ### Highlights
 - Six selectable fighters and one final rival, three distinct procedural arenas.
