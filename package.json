@@ -1,0 +1,20 @@
+{
+  "name": "neon-fist-classic",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node tests/run.cjs chrome test-results/chrome",
+    "test:edge": "node tests/run.cjs msedge test-results/edge",
+    "test:extra": "node tests/extra.cjs chrome test-results/extra-chrome.json",
+    "test:d2": "node tests/d2.cjs chrome test-results/d2-chrome",
+    "test:actual": "node tests/actual-match.cjs chrome test-results/actual-match",
+    "test:stability": "node tests/stability.cjs test-results/stability.json",
+    "test:d3": "node tests/d3.cjs chrome test-results/d3-chrome"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.0"
+  },
+  "license": "GPL-3.0-only",
+  "author": "xixing404-pixel"
+}
