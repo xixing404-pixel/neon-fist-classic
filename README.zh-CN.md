@@ -10,7 +10,9 @@
 **v1.0.0 · 无需安装 · 无需注册 · 离线游玩**
 
 ## 开始游玩
-在线试玩预计使用 GitHub Pages，尚未部署。现在可在桌面 Chrome 或 Edge 双击打开 [index.html](index.html)。也可用任意本地静态服务器打开，支持仓库子路径。添加 `?lang=zh` 或 `?lang=en` 可直接选语言；偏好与生存纪录在浏览器允许时仅保存在本地。
+**[中文试玩](https://xixing404-pixel.github.io/neon-fist-classic/?lang=zh) · [Play in English](https://xixing404-pixel.github.io/neon-fist-classic/?lang=en)**
+
+离线游玩时，用桌面版 Chrome 或 Edge 打开 [index.html](index.html)。也可用任意本地静态服务器打开，支持仓库子路径。添加 `?lang=zh` 或 `?lang=en` 可直接选语言；偏好与生存纪录在浏览器允许时仅保存在本地。
 
 ### 核心特点
 - 六名可选斗士、一名最终对手、三个风格独立的程序化场景。
